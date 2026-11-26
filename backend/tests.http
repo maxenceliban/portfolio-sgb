@@ -1,0 +1,9 @@
+### Tous les projets
+GET http://localhost:3000/api/projets
+### Filtrés par tag
+GET http://localhost:3000/api/projets?tag=IoT
+### Un projet
+GET http://localhost:3000/api/projets/capteurs-
+co2
+### Projet inexistant -> 404
+GET http://localhost:3000/api/projets/nexiste-pas
