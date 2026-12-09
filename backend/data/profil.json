@@ -1,1 +1,24 @@
-[]
+{
+  "nom": "Maxence LIBAN",
+  "titre": "Apprenti Chef de Projet Smart Building — Master Smart & Green Building (ESIEE-IT)",
+  "accroche": "Concevoir, dimensionner et piloter des systèmes intelligents, la GTB et l'IoT au service de la performance des bâtiments.",
+  "disponibilite": "Île-de-France (Basé à Vanves) • Rythme alternance : 7 semaines entreprise / 4 semaines formation",
+  "github": "https://github.com/maxenceliban/portfolio-sgb",
+  "linkedin": "https://fr.linkedin.com/in/maxence-liban",
+  "email": "maxence.liban@outlook.fr",
+  "cv": "/cv-maxence-liban.pdf",
+  "apropos": [
+    "Étudiant en Master Smart & Green Building en alternance à l'ESIEE-IT (2025–2027), j'ai développé une solide expérience terrain en domotique, GTB, maintenance multitechnique et études/diagnostics CFO-CFA.",
+    "J'allie sens de l'organisation, travail en équipe et maîtrise d'outils métiers (Revit, AutoCAD, ETS 5, Dialux, Zelio Soft 2, WinRelais, IP Video Design Tool) pour accompagner la transition intelligente des bâtiments."
+  ],
+  "langues": [
+    { "langue": "Français", "niveau": "Langue maternelle (C2)" },
+    { "langue": "Anglais", "niveau": "Courant (B2)" },
+    { "langue": "Espagnol", "niveau": "Intermédiaire (B1)" }
+  ],
+  "interets": [
+    "Ski (étoile d'or)",
+    "Football (9 ans en club)",
+    "Tennis de table (2 ans en club)"
+  ]
+}

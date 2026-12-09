@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "periode": "2025 – 2027",
+    "titre": "Master Smart & Green Building en alternance",
+    "lieu": "ESIEE-IT, Pontoise (95300)",
+    "description": "Concevoir, dimensionner et piloter des systèmes intelligents dans les bâtiments ; IoT for Smart Building, contrôle et automatisation (PLC, KNX, DALI, SCADA), BIM."
+  },
+  {
+    "periode": "2024 – 2025",
+    "titre": "Apprenti chargé de production CFO/CFA",
+    "lieu": "ARIESS CONSULTING, Méré (78490)",
+    "description": "Visites sur site pour diagnostics de sûreté des bâtiments ; production de différents documents : carnets de plans, diagnostics, estimations financières et synoptiques."
+  },
+  {
+    "periode": "2024 – 2025",
+    "titre": "Licence Professionnelle Domotique : coordinateur de projet immotique et objets intelligents (en alternance)",
+    "lieu": "Montigny-le-Bretonneux (78180)",
+    "description": "Coordination de projets immotiques et objets connectés appliqués au bâtiment."
+  },
+  {
+    "periode": "2022 – 2024",
+    "titre": "Apprenti technicien multitechnique",
+    "lieu": "CBRE GWS FRANCE, Paris (75009)",
+    "description": "Contrôle à distance de l'éclairage, de la climatisation, du chauffage ou encore des centrales de traitement d'air via la GTB ; maintenance et dépannage des équipements."
+  },
+  {
+    "periode": "2022 – 2024",
+    "titre": "BTS FED (Fluides, Énergies, Domotique) option domotique et bâtiments communicants (en alternance)",
+    "lieu": "Montigny-le-Bretonneux (78180)",
+    "description": "Formation en alternance orientée systèmes fluides, énergétiques et domotiques du bâtiment."
+  },
+  {
+    "periode": "2021 – 2022",
+    "titre": "Classe préparatoire intégrée ingénieur (1re année)",
+    "lieu": "ECE, Paris (75015)",
+    "description": "Première année de cycle préparatoire ingénieur."
+  },
+  {
+    "periode": "2021",
+    "titre": "Baccalauréat STI2D option ITEC (Innovations Technologiques et Éco Conception) — Mention Assez Bien",
+    "lieu": "Lycée Saint Nicolas, Paris (75006)",
+    "description": "Spécialité innovation technologique et éco-conception."
+  }
+]

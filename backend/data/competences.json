@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "groupe": "Smart Building, GTB & Domotique",
+    "items": [
+      { "nom": "Maintenance & dépannage d'appareils domotiques", "niveau": 3 },
+      { "nom": "Gestion à distance (habitat, bâtiments & GTB)", "niveau": 3 },
+      { "nom": "Études d'implantations d'équipements domotiques", "niveau": 3 },
+      { "nom": "IoT for Smart Building, contrôle & automatisation (PLC, KNX, DALI, SCADA)", "niveau": 2 },
+      { "nom": "Building Information Management (BIM)", "niveau": 2 },
+      { "nom": "Gestion de l'énergie et de l'environnement", "niveau": 2 }
+    ]
+  },
+  {
+    "groupe": "Logiciels & Programmation",
+    "items": [
+      { "nom": "AutoCAD & Revit", "niveau": 2 },
+      { "nom": "ETS 5, Dialux, Zelio Soft 2, WinRelais", "niveau": 2 },
+      { "nom": "IP Video Design Tool", "niveau": 2 },
+      { "nom": "Word, Excel, PowerPoint", "niveau": 3 },
+      { "nom": "Programmation (Python, C/C++)", "niveau": 1 }
+    ]
+  }
+]

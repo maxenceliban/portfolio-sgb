@@ -1,1 +1,53 @@
-[]
+[
+  {
+    "slug": "pilotage-gtb-eclairage-cta",
+    "titre": "Supervision et pilotage à distance via GTB (éclairage, CVC et CTA)",
+    "annee": 2024,
+    "resume": "Suivi et contrôle à distance de l'éclairage, du chauffage, de la climatisation et des centrales de traitement d'air pour maintenir le confort et la continuité d'exploitation.",
+    "image": "/images/projets/photo-1.jpg",
+    "imageAlt": "Équipements techniques et supervision de bâtiment tertiaire",
+    "tags": ["GTB", "Énergie"],
+    "technos": ["GTB", "CVC / CTA", "Maintenance multitechnique", "Dépannage"],
+    "contexte": "Exploitation multitechnique de bâtiments tertiaires nécessitant une réactivité rapide et un pilotage fiable des lots techniques.",
+    "realisations": [
+      "Contrôle et ajustement des consignes d'éclairage, chauffage, climatisation et CTA via la GTB",
+      "Diagnostic, maintenance préventive et dépannage des équipements techniques sur site",
+      "Suivi du bon fonctionnement des installations au quotidien"
+    ],
+    "resultat": "Meilleure maîtrise des équipements techniques et réactivité renforcée lors des interventions."
+  },
+  {
+    "slug": "etudes-diagnostics-surete-cfo-cfa",
+    "titre": "Diagnostics de sûreté et dossiers techniques CFO / CFA",
+    "annee": 2025,
+    "resume": "Réalisation de visites sur site et production de carnets de plans, synoptiques, diagnostics et estimations financières pour des projets de sûreté et courants forts/faibles.",
+    "image": "/images/projets/photo-2.jpg",
+    "imageAlt": "Étude technique, plans et diagnostics d'installation bâtimentaire",
+    "tags": ["CFO/CFA", "Études"],
+    "technos": ["AutoCAD", "IP Video Design Tool", "Diagnostics sûreté", "Synoptiques"],
+    "contexte": "Nécessité de formaliser des études claires et chiffrées à partir d'observations terrain sur des bâtiments existants.",
+    "realisations": [
+      "Conduite de visites sur site pour évaluer les besoins et contraintes de sûreté",
+      "Élaboration de carnets de plans, synoptiques et rapports de diagnostic",
+      "Préparation d'estimations financières structurées pour appuyer la prise de décision"
+    ],
+    "resultat": "Dossiers techniques et financiers exploitables pour le pilotage et le chiffrage des opérations."
+  },
+  {
+    "slug": "conception-immotique-iot-bim",
+    "titre": "Étude d'implantation domotique, automatisation et approche BIM",
+    "annee": 2026,
+    "resume": "Conception et implantation de solutions domotiques et intelligentes articulant automatismes, capteurs connectés et maquette numérique du bâtiment.",
+    "image": "/images/projets/photo-3.jpg",
+    "imageAlt": "Modélisation de bâtiment et systèmes intelligents",
+    "tags": ["Domotique", "IoT", "BIM"],
+    "technos": ["ETS 5", "Revit", "Dialux", "Zelio Soft 2", "WinRelais"],
+    "contexte": "Intégrer des équipements domotiques, d'éclairage et d'automatisation tout en structurant l'information bâtimentaire.",
+    "realisations": [
+      "Étude d'implantation des équipements domotiques et d'éclairage (ETS 5, Dialux)",
+      "Logique d'automatisation et schémas de commande (Zelio Soft 2, WinRelais)",
+      "Intégration et coordination des données sur maquette Revit dans une logique BIM / Smart Building"
+    ],
+    "resultat": "Architecture technique cohérente reliant domotique, automatismes et données du bâtiment."
+  }
+]
