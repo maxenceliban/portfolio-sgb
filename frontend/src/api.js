@@ -1,4 +1,6 @@
-const API_URL = (import.meta.env.VITE_API_URL || "").replace(/\/$/, "");
+const API_URL = (
+  import.meta.env.VITE_API_URL || "https://portfolio-sgb-sooty.vercel.app"
+).replace(/\/$/, "");
 
 async function getJson(endpoint) {
   const response = await fetch(`${API_URL}${endpoint}`);
